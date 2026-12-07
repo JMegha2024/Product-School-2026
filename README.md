@@ -6,7 +6,7 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 
 ---
 
-## Deliverables at a glance
+## Deliverables at a glance **
 
 | # | Deliverable | Module | Status | File |
 |---|---|---|---|---|
