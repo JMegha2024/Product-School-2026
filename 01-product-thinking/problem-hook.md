@@ -10,4 +10,4 @@
 ## Cold-read your own hook
 - **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** high- stakes threat  since  platform is under uitlized because of complexity
 - **Is the moment of misery a systemic problem or just an edge case?:** systemic problem
-- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** _(not filled in)_
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** _yes_
