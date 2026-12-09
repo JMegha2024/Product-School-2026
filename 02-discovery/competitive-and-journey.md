@@ -12,4 +12,4 @@ Staff read the stops aloud while Elena records or remembers them.
 Elena rebuilds the route manually and resumes driving.
 - **Core frustration, the exact moment the process feels most “broken”:** She’s already on the job, but suddenly has to call the office and manually reconstruct her route just to continue.
 - **The evidence, a specific quote or behavior from the research that proves this:** Elena’s app crashed mid-route and all remaining stops were lost, so she called the office and had staff read the stops back to her. That behavior shows the disruption forced her to leave the app and rely on manual help to continue.
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** _(not filled in)_
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** 02-discovery/routelogic_velocity_future_state_4_stage.html
