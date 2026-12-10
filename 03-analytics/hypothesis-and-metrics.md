@@ -1,33 +1,37 @@
 # Hypothesis & Success Metrics (Module 3)
 
-> **Module 3 · ★ Deliverable 3.** Repo file `03-analytics/hypothesis-and-metrics.md`, part of your submission.
-> Do the lab in the **Module 3 · Lab Guide** (linked from the Module 3 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It feeds the **Problem, Value & Hypothesis** slide of your Module 6 final deck.
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
-
 ## Pre-work · Hypothesis check
-- **Role: who you are solving for (from Module 2):** _(not filled in)_
-- **Goal: what this user is ultimately trying to achieve:** _(not filled in)_
-- **Friction / moment of misery: the specific pain blocking their goal:** _(not filled in)_
-- **Current workaround: the external tool or manual process they rely on (Module 2):** _(not filled in)_
-- **Problem hook: your one-sentence framing of the business crisis (Module 1):** _(not filled in)_
-- **Value proposition: the outcome your initiative promised to deliver (Module 1):** _(not filled in)_
+- **Role , who you are solving for (from M2):** Frontline User driver
+- **Goal , what this user is ultimately trying to achieve:** She wants to finish her deliveries quickly without losing track of stops.
+- **Friction / moment of misery , the specific pain blocking their goal:** Mid-route, the app crashed and erased her remaining stops, forcing her to call the office to have them read back and costing her 20 minutes.
+- **Current workaround , the external tool or manual process they rely on (M2):** Call to office desk for manual intervention
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** Route continuity is fragile: crashes can erase remaining stops, and the app cannot reliably support work in low-connectivity areas.
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** For frontline logistics coordinators who need to keep deliveries moving, RouteLogic Velocity aims to make everyday coordination simpler and faster—so they can spend less time on administrative workarounds and more time acting on what matters.
 
 ## Read your data snapshots
-- **Funnel data: does it confirm your Module 2 friction point?:** _(not filled in)_
-- **Retention patterns: do they match the workaround your persona used?:** _(not filled in)_
-- **LTV gap and content mix: do they confirm the moment of misery your persona described?:** _(not filled in)_
-- **Tool adoption: does low adoption confirm your persona is burdened by tools they do not use?:** _(not filled in)_
-- **Workflow data: does it match the manual process you documented in Module 2?:** _(not filled in)_
-- **CSAT heatmap: which cell maps most directly to your persona's friction?:** _(not filled in)_
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** _(not filled in)_
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** _(not filled in)_
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** _(not filled in)_
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** the adoption snapshot supports investigating whether low-use features add unnecessary complexity.
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** RouteLogic’s coordinator workflow has significant friction , but driver side data is missing
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** Since Avg. daily time lost will get worsen
 
 ## Step 3 · Craft your hypothesis
-- **Qualitative evidence (Module 2): the specific friction for your persona:** _(not filled in)_
-- **Quantitative evidence (Module 3): the metric or data point that confirms the pain, with the number:** _(not filled in)_
-- **Persona: role, goal and the friction you confirmed:** _(not filled in)_
-- **Problem you are solving: one sentence on the friction this initiative removes:** _(not filled in)_
-- **Strategic outcome: the behavior change you expect, and how it maps to retention, revenue or churn:** _(not filled in)_
-- **Primary success metric: the leading indicator that tells you the gap is closing:** _(not filled in)_
-- **Guardrail metric: the metric that must not drop:** _(not filled in)_
-- **Decision window: how much time or data before you scale, pivot or kill:** _(not filled in)_
-- **Your full hypothesis sentence: name the metric, the persona and the outcome:** _(not filled in)_
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** Mid-route, Elena’s app crashed and erased her remaining stops. She called the office to have staff read them back, then manually rebuilt her route—losing about 20 minutes.
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** 31 minutes per day
+ unproductive a 3.4× increase.
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** She relies on the app to navigate her daily route. She wants to finish deliveries quickly without losing track of stops. Her confirmed friction is that a mid-route crash erased her remaining stops, forcing an office call and manual route reconstruction.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** When an interruption removes a driver’s remaining stops, the driver lacks a simple way to recover the route and resume deliveries without calling the office and rebuilding it manually.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** More drivers independently recover interrupted routes and continue deliveries, reducing workaround dependence and improving the frontline experience. This may support retention and reduce complexity-driven churn risk, but that downstream impact still needs validation.
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** share of qualifying interruptions after which drivers restore their remaining stops and resume in the app without office help or manual reconstruction.
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** Route completion rate:
+ share of assigned stops completed by end of shift. It must not decline by more than 
+1 percentage point
+ versus baseline. Monitor missed stops and crash rates as diagnostics.
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** Proposed:
+ establish a baseline, then run a 
+4-week pilot
+. Decide after at least 
+30 drivers and 100 qualifying recovery events
+; extend the pilot if that minimum isn’t reached. Scale if recovery improves by at least 20 points and the guardrail holds. Otherwise investigate or pivot; stop if recovery does not improve and completion worsens. These are proposed thresholds, not findings from the snapshots.
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on Elena’s documented 20-minute route-reconstruction workaround and the M3 finding that users lose 31 minutes per day to manual workarounds, I believe that making interrupted routes easy to recover without office assistance for Elena and other route drivers will help them resume deliveries independently, increasing the independent route-recovery rate by at least 20 percentage points from baseline. I will protect the route completion rate (no decline greater than 1 percentage point) and make a go/no-go decision after a 4-week pilot, with at least 30 drivers and 100 qualifying recovery events.
